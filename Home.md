@@ -10,6 +10,8 @@ Find step-by-step instructions for the main features of MSFS Addon Dispatch.
 
 - [Documents](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Documents) — Find PDF manuals inside your add-ons and open them in the default Windows reader.
 
+- [Settings, backups and troubleshooting](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Settings-backups-and-troubleshooting) — Find your local data, manage database backups and locate diagnostic logs.
+
 ## Quick start
 
 1. Download the portable executable from the [0.9.6 pre-release](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.6).

@@ -4,6 +4,8 @@ Find step-by-step instructions for the main features of MSFS Addon Dispatch.
 
 ## Feature guides
 
+- [Getting started](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Getting-started)
+- [Guide en français](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Guide-francais)
 - [Sidebar guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Sidebar-guide) — Add add-ons, find uncategorized items, reuse pinned views and manage activation groups.
 - [Thumbnail management](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Thumbnail-management) — Add images, select the main thumbnail, browse a gallery and remove unwanted images.
 - [Serper setup](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Serper-setup) — Configure optional in-app image search with your own API key.
@@ -14,7 +16,7 @@ Find step-by-step instructions for the main features of MSFS Addon Dispatch.
 
 ## Quick start
 
-1. Download the portable executable from the [0.9.6 pre-release](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.6).
+1. Download the portable executable from the [Releases page](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases).
 2. Select your add-on library (required) in the welcome setup. Community is optional for library management; configure it before activating or deactivating add-ons.
 3. Run **Scan**, then use the library filters and views to find your add-ons.
 4. Activate the content you want for your flight, or import archives using **Add new addon** or drag and drop.

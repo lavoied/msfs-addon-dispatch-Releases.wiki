@@ -7,6 +7,7 @@ Find step-by-step instructions for the main features of MSFS Addon Dispatch.
 - [Getting started](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Getting-started)
 - [Guide en français](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Guide-francais)
 - [Sidebar guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Sidebar-guide) — Add add-ons, find uncategorized items, reuse pinned views and manage activation groups.
+- [Airport locations and BGL coordinates](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Airport-locations-and-BGL-coordinates) — Learn how Dispatch places airports on the map and check missing or unexpected positions.
 - [Thumbnail management](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Thumbnail-management) — Add images, select the main thumbnail, browse a gallery and remove unwanted images.
 - [Serper setup](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Serper-setup) — Configure optional in-app image search with your own API key.
 

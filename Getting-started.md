@@ -45,3 +45,5 @@ Orange triangle — Multiple add-on folders have the same name. Compare their lo
 Open All add-ons to clear filters. If you just added the folder in File Explorer, run a scan.
 
 The map only shows scenery with known coordinates. Object libraries and scenery without coordinates are still available in the list.
+
+See [Airport locations and BGL coordinates](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Airport-locations-and-BGL-coordinates) to check where a position came from or why an airport is missing from the map.

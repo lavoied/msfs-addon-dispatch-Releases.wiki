@@ -1,16 +1,20 @@
-# Documents
+# Find PDF manuals and checklists
 
-Find PDF guides without searching through your add-on folders manually.
+Open **Documents** in the sidebar. Dispatch clears the previous library filters when you enter this view. A filter you used to find an aircraft in Covers must be selected again here.
 
-1. Run **Scan** to index PDF files in your existing library. Newly imported add-ons are indexed as well.
-2. Click **Documents** in the left sidebar.
-3. Use the normal categories and filters above the results, such as Aircraft, Scenery, developer or tags.
-4. Browse the matching add-ons and click a document to open it in your **default Windows PDF reader**.
+## Find a particular manual
 
-PDF files are grouped by add-on. Their filenames and relative paths help distinguish multiple guides. Only add-ons with indexed PDF documents appear in this view.
+1. Select **Aircraft**, then narrow the results by developer or tag.
+2. Find the aircraft in the results. Each group contains the PDFs indexed for that add-on. Use the relative paths to distinguish similarly named files in different folders.
+3. Click a PDF to open it in the default Windows reader. The document stays inside its package folder.
 
-Dispatch stores references to the documents, not copies. Files remain inside their add-on folders. After moving, adding or removing PDF files manually, scan the library again to refresh the list.
+## When a manual is missing
 
-This version supports PDFs found inside the add-on folders. It does not include an embedded PDF reader, external document attachments or a shortcut from Details.
+| Symptom | What to check |
+| --- | --- |
+| No documents match the filters | Clear the filters inside Documents. |
+| An add-on is absent | Only packages containing indexed PDFs appear. Confirm the file is inside the add-on folder. |
+| You added or moved a manual in File Explorer | Run **Scan the library** to refresh the index. Imports are indexed automatically. |
+| A listed PDF fails to open | Confirm the file still exists, then open it in File Explorer to check the Windows PDF association. |
 
-[Back to the user guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki)
+Dispatch stores file references. A [catalog backup](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Settings-backups-and-troubleshooting) cannot recover a missing manual. Keep a copy of the original package.

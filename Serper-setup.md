@@ -1,17 +1,20 @@
-[User guide home](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki)
+# Set up optional image search
 
-# Optional thumbnail search with Serper
+Serper lets you search for images inside Dispatch. You can also use [Google Images or clipboard paste](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Thumbnail-management) without setting up a key.
 
-Dispatch can search for thumbnail images directly in the application using your own **Serper API key**. This is optional: importing, organizing, activating add-ons and using the offline map do not require a Serper account.
+## Connect your account
 
-1. Create an account at [serper.dev](https://serper.dev/) and obtain your API key from your account dashboard.
-2. Open **Settings → Image search** in Dispatch.
-3. Paste the key into **Serper API key**, choose **Images per search** (5 by default, up to 20), and save your settings.
-4. Select an add-on, open **Details**, enter edit mode and click **Add Thumbnail via Serper API**.
-5. Pick an image from the search results to add it to the add-on's gallery. Request the next set of results if you need more choices.
+1. Obtain your own API key from [Serper](https://serper.dev/). Keep it private and out of screenshots, reports and public issues.
+2. In **0.9.9**, open **Settings → Thumbnails → Image search**. In **0.9.8**, look for **Image search** in Settings.
+3. Paste the key into **Serper API key**. Set **Images per search** between 5 and 20. The default is 5.
+4. Save the settings. Select an add-on and open **Details → Edit → Thumbnails** in 0.9.9.
+5. Choose **Add Thumbnail via Serper API**. The search uses the add-on name, developer, airport code when available and MSFS. Select a result to add it, then choose **Set as primary** to change the cover.
 
-Image search uses the add-on's name and developer to help find relevant results. You can keep multiple thumbnails, remove images and choose the main thumbnail. Clipboard paste and opening Google Images remain available alternatives.
+Use **Show next** to request another set of results. Searches use your Serper account and its available credits.
 
-Keep your API key private. Requests use your own Serper account and its available credits; account limits and pricing are managed by Serper.
+## If a search fails
 
-[Back to the user guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki)
+- **No search button** — Reopen Settings and check that the key was saved.
+- **Search rejected** — Check your key and remaining credits.
+- **Search works but an image will not download** — The source may reject the request, time out or return an unsupported image. Try another result. Dispatch also rejects downloads over 32 MB and images over 40 million pixels.
+- **No useful results** — Search manually in a browser and paste the picture into the gallery.

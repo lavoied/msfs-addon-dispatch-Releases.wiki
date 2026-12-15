@@ -1,27 +1,38 @@
-[User guide home](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki)
+# Edit details and manage thumbnails
 
-# Managing add-on thumbnails
+Select a single add-on and open **Details**. The panel stays open while you browse, so check the displayed name before making changes. These instructions show the published **0.9.9 pre-release**.
 
-Select an add-on, open **Details** and click **Edit** to manage its thumbnail gallery.
+**Using 0.9.8 stable?** Select the add-on and choose **Details → Edit**. The gallery appears directly in the editor. The separate **Thumbnails** button shown below is part of 0.9.9.
 
-![How to search for and manage add-on thumbnails in Dispatch](https://raw.githubusercontent.com/lavoied/msfs-addon-dispatch-Releases/main/images/thumbnail-guide-en.png)
+## Edit the catalog entry
 
-### Add an image
+Choose **Edit**. You can shorten the display name, correct the category, assign a subcategory and tags, or add notes and a source URL. A name change affects the catalog and leaves the package manifest intact. The developer and installed version are read-only.
 
-- **Add Thumbnail via Serper API** opens image search inside Dispatch. Click a result to add that image to the gallery. Use **Show next 5** (or your configured result count) to browse more results. See the [Serper setup guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Serper-setup) if you have not entered an API key yet.
-- **Search Google Images** opens a search in your web browser. Copy an image, return to Dispatch and use **Paste image from clipboard** when a valid image is available.
-- You can keep several thumbnails for the same add-on; adding an image does not require removing the existing ones.
+Use **Save** to keep changes to the entry or **Cancel** to discard them. A category correction made here persists across scans. An [import-time correction](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Import-and-update) has a different scope.
 
-### Choose the main image
+## Replace the cover
 
-The current main image is marked **Primary**. When the gallery contains more than one image, click **Set as primary** below another image to make it the default thumbnail.
+1. In **Details → Edit**, choose **Thumbnails** in the upper-right corner of the picture.
+2. Add an image using one of the methods below. You can keep the original and several alternatives.
+3. Choose **Set as primary** under the image you want on the cover. Look for **Primary** and check the cover in the library.
+4. Click **Thumbnails** again to collapse the gallery. If you edited other fields, save those separately.
 
-Use the left and right arrows on the cover or in Details to browse the gallery. The arrows appear only when there is more than one image.
+![The published 0.9.9 editor with the Thumbnails button, gallery, search and paste controls](https://raw.githubusercontent.com/lavoied/msfs-addon-dispatch-Releases/main/images/demo-thumbnails.jpg)
 
-### Remove an image
+| Image source | How to add it |
+| --- | --- |
+| Screenshot or image on the clipboard | Copy the picture itself, then choose **Paste image from clipboard**. |
+| Web browser | Choose **Search Google Images**, copy an image in the browser and paste it in Dispatch. |
+| In-app search | [Configure Serper](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Serper-setup), choose **Add Thumbnail via Serper API** and select a result. |
 
-Click the small **×** in the upper-right corner of its thumbnail in the editor. Removing a package-provided thumbnail from the gallery does not delete the original image from the add-on folder, and scanning the library again will not automatically bring that removed image back.
+## Why is Save still gray?
 
-**Thumbnail changes are saved immediately.** They do not wait for the metadata **Save** button, and **Cancel** does not undo thumbnail additions, removals or main-image changes.
+Thumbnail changes take effect immediately. If you changed only images, the metadata **Save** button can stay disabled. **Cancel** leaves those image changes in place but discards unsaved edits to fields such as notes. Check the name and notes before leaving the editor.
 
-[Back to the user guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki)
+## Browse or remove an image
+
+Use the arrows on the cover or in Details to browse multiple images. Browsing alone leaves the primary choice unchanged.
+
+Use the small **× on the thumbnail inside the gallery** to remove an image. Be careful with the separate delete action on the library card. Removing a package image from the gallery leaves its source file in place. A later scan will not automatically restore that removed thumbnail.
+
+[Watch the cover demonstration](https://lavoied.github.io/msfs-addon-dispatch-Releases/#videos)

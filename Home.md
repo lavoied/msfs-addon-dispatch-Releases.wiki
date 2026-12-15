@@ -1,27 +1,29 @@
-# MSFS Addon Dispatch — User Guide
+# MSFS Addon Dispatch user guide
 
-Find step-by-step instructions for the main features of MSFS Addon Dispatch.
+Use this Wiki for instructions, examples and troubleshooting. For short demonstrations, [watch the six video tutorials](https://lavoied.github.io/msfs-addon-dispatch-Releases/#videos).
 
-## Feature guides
+**Versions covered** · [0.9.8 stable](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.8) and [0.9.9 pre-release](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.9) on Windows x64 with Microsoft Flight Simulator 2024. Steps use English button names. Features specific to 0.9.9 are marked.
 
-- [Getting started](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Getting-started)
-- [Guide en français](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Guide-francais)
-- [Sidebar guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Sidebar-guide) — Add add-ons, find uncategorized items, reuse pinned views and manage activation groups.
-- [Airport locations and BGL coordinates](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Airport-locations-and-BGL-coordinates) — Learn how Dispatch places airports on the map and check missing or unexpected positions.
-- [Thumbnail management](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Thumbnail-management) — Add images, select the main thumbnail, browse a gallery and remove unwanted images.
-- [Serper setup](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Serper-setup) — Configure optional in-app image search with your own API key.
+## Where are your add-ons now?
 
-- [Documents](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Documents) — Find PDF manuals inside your add-ons and open them in the default Windows reader.
+| Starting point | First step |
+| --- | --- |
+| I already have a library outside Community. | [Choose the folders and run your first scan](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Getting-started). |
+| I downloaded one or more archives. | [Import or update a package](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Import-and-update). |
+| I installed a package directly in Community. | [Identify the installation and decide whether to transfer it](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Add-on-transfer) in 0.9.9. |
+| I own a Marketplace airport and another version of the same airport. | [Compare versions and manage the Marketplace entry](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Diagnostics-and-Marketplace). |
 
-- [Settings, backups and troubleshooting](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Settings-backups-and-troubleshooting) — Find your local data, manage database backups and locate diagnostic logs.
+## Work with your library
 
-## Quick start
+- [Library, filters and presets](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Sidebar-guide) · Classify add-ons, compare versions, pin searches and save a flight setup.
+- [Scenery map](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Scenery-map) · Zoom, filter by subcategory and activate an area.
+- [Airport locations](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Airport-locations-and-BGL-coordinates) · Understand BGL coordinates and investigate a missing airport.
+- [Details and thumbnails](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Thumbnail-management) · Edit a catalog entry, change its cover and understand what saves immediately.
+- [Optional Serper search](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Serper-setup) · Configure in-app image search or use the clipboard.
+- [PDF manuals](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Documents) · Find guides and resolve missing files.
 
-1. Download the portable executable from the [Releases page](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases).
-2. Select your add-on library (required) in the welcome setup. Community is optional for library management; configure it before activating or deactivating add-ons.
-3. Run **Scan**, then use the library filters and views to find your add-ons.
-4. Activate the content you want for your flight, or import archives using **Add new addon** or drag and drop.
+## Before changing your setup
 
-> **Pinned views** remember what you want to see. **Activation groups** remember what you want to activate.
+[Check what a backup includes](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Settings-backups-and-troubleshooting) before moving files or restoring a catalog. If something looks wrong, start with [troubleshooting](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Troubleshooting).
 
-[Project overview and requirements](https://github.com/lavoied/msfs-addon-dispatch-Releases#readme) · [Release notes](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases) · [Feedback and suggestions](https://github.com/lavoied/msfs-addon-dispatch-Releases/issues)
+[Download Dispatch](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases) · [Report an issue](https://github.com/lavoied/msfs-addon-dispatch-Releases/issues)

@@ -1,0 +1,1 @@
+[User guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Home) · [Video tutorials](https://lavoied.github.io/msfs-addon-dispatch-Releases/#videos) · [Release notes](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases) · [Report an issue](https://github.com/lavoied/msfs-addon-dispatch-Releases/issues)

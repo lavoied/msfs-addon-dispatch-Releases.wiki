@@ -1,5 +1,7 @@
 # Airport locations and BGL coordinates
 
+For map controls and area selection, see [Scenery map](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Scenery-map).
+
 Open **Details → Location** for a scenery add-on. If you see **BGL coordinates**, Dispatch read the position from an airport record inside the scenery package. The point represents the airport location defined by the scenery creator. It may be some distance from the terminal or a runway threshold.
 
 ## How Dispatch reads a scenery package
@@ -24,12 +26,12 @@ Some scenery packages add buildings, vegetation or other objects without definin
 
 If a scan finds no usable airport position, Dispatch keeps any location already saved in the catalog. Otherwise, it can look up a saved airport code or infer one from a folder name such as `example-airport-cyul-montreal`. The lookup must return exactly one match. **OurAirports** in the Location section identifies this source.
 
-If no position is available, the add-on remains in the library. Use **Without coordinates** in the Scenery view to find these packages.
+If no position is available, the add-on remains in the library. Switch to **Scenery → List** and select **Without coordinates** to find these packages.
 
 ## Check a specific airport
 
 1. Select the add-on and open **Details → Location**.
 2. Click **Refresh location information** (⟳) to analyze that package again.
-3. In **Location diagnostics**, review the BGL filenames, detected codes and coordinates. For a single airport, look for the distance to the reference point when a match is available.
+3. In **Location diagnostics**, expand **View analysis details** when available. Review the BGL filenames, detected codes and coordinates. For a single airport, look for the distance to the reference point when a match is available.
 
 Refreshing can update the location in the Dispatch catalog. It leaves the original scenery files unchanged.

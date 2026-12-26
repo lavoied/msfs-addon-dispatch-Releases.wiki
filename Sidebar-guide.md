@@ -1,39 +1,31 @@
-# Filter the library and save a flight setup
+# Library and Filters
 
-![Covers with the Demo tag applied, pinned views and presets on the left, and Details on the right](https://raw.githubusercontent.com/lavoied/msfs-addon-dispatch-Releases/main/images/demo-details.jpg)
+Find packages by name, category, country, developer or tag. Add favorites and ratings to make your collection easier to browse.
 
-## Find a starting point
+## Choose a View
 
-| Sidebar shortcut | When to use it |
+| View | Best for |
 | --- | --- |
-| **All add-ons** | Clear the current library filters and start a new search. |
-| **Recently added** | Check the packages you just imported, newest first. |
-| **Recently updated** | Review the most recent package updates. |
-| **All active** | Check the full active set before saving a preset. |
-| **Uncategorized** | Find packages that still need a subcategory. |
-| **Documents** | Start a separate [PDF search](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Documents) with fresh filters. |
+| **Covers** | Recognizing add-ons by their images. |
+| **List** | Comparing versions and sizes; sorting, resizing and rearranging columns. |
+| **[Map](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Scenery-map)** | Finding scenery by location. |
 
-## Organize a mixed collection
+In List, use **Ctrl-click** to select individual rows or **Shift-click** for a range. Select packages in the same main category to edit tags and subcategories together.
 
-Suppose you fly floatplanes to small Canadian airfields. In **Settings → Categories** (0.9.9), create *Floatplanes* under Aircraft and *Bush strips* under Scenery. Give both types of add-on the tag *Bush flying*. A subcategory belongs to one main category. A tag can connect aircraft, scenery and utilities.
+## Narrow the Results
 
-Select **Scenery**, then *Bush strips* and *Canada*. Narrow the results by developer, tags, favorites, rating or **Active**. Select × beside a filter to remove only that condition. To see aircraft and scenery together, start with **All add-ons** and select the shared tag.
+1. Choose **Aircraft**, **Scenery** or **Other**, or start from **All add-ons**.
+2. Combine filters such as country, developer, tags, favorites, rating and active status.
+3. Remove a filter with its **×**, or clear filters to start over.
 
-**Covers** helps you recognize a package by its image. **List** lets you sort, resize and reorder columns. Use Ctrl-click for individual rows or Shift-click for a range. Select add-ons in the same main category to edit shared tags and subcategories together. [Map](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Scenery-map) shows scenery with known positions.
+Create subcategories in **Settings → Categories**. A subcategory belongs to one main category; a tag can connect aircraft, scenery and utilities.
 
-## Save a search
+## Useful Shortcuts
 
-Choose **Pin this view**, enter a name and select **Pin**. Reopening it reapplies the filters. Newly imported scenery that matches will appear automatically. Use the pinned view’s **⋯** menu to rename or delete the shortcut. Neither action changes activation or deletes packages.
+| Shortcut | Shows |
+| --- | --- |
+| **Recently added / Recently updated** | Your newest additions or updates, newest first. |
+| **All active** | The complete active set. |
+| **Uncategorized** | Packages without a subcategory. |
 
-## Save a preset
-
-1. Close MSFS. Activate the aircraft, scenery and utilities you want together.
-2. Open **All active**. Review everything here, including packages hidden by your previous filters.
-3. Choose **+** beside **Presets**, check the count and enter a name. The preset captures active add-ons, regardless of which rows were selected.
-4. To use it later, choose the preset and open **⋯ → Apply**. Review the counts to enable and disable before confirming.
-
-> **Apply** activates the members and deactivates other managed add-ons. Clicking a preset name alone selects it. Direct installations outside the library remain separate.
-
-Use **Edit** to change membership. Check the hidden count when filters are active. Clear the filters to review all members before saving. Deleting a preset removes the saved set and keeps the packages.
-
-If you used an older version, **Groups** became **Presets** in 0.9.8. Existing sets were retained.
+Want to reuse your filters? [Pin a view or save a preset →](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Views-and-presets)

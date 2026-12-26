@@ -1,20 +1,18 @@
-# Find PDF manuals and checklists
+# Documents
 
-Open **Documents** in the sidebar. Dispatch clears the previous library filters when you enter this view. A filter you used to find an aircraft in Covers must be selected again here.
+Find PDF manuals and checklists without browsing package folders.
 
-## Find a particular manual
+1. Open **Documents** in the sidebar. This view starts with fresh filters.
+2. Search or filter to find the add-on. PDFs are grouped by package.
+3. Select a PDF to open it in your default Windows reader. Select the add-on image or name to open Details.
 
-1. Select **Aircraft**, then narrow the results by developer or tag.
-2. Find the aircraft in the results. Each group contains the PDFs indexed for that add-on. Use the relative paths to distinguish similarly named files in different folders.
-3. Click a PDF to open it in the default Windows reader. The document stays inside its package folder.
+## Missing a Manual?
 
-## When a manual is missing
-
-| Symptom | What to check |
+| Problem | Check |
 | --- | --- |
-| No documents match the filters | Clear the filters inside Documents. |
-| An add-on is absent | Only packages containing indexed PDFs appear. Confirm the file is inside the add-on folder. |
-| You added or moved a manual in File Explorer | Run **Scan the library** to refresh the index. Imports are indexed automatically. |
-| A listed PDF fails to open | Confirm the file still exists, then open it in File Explorer to check the Windows PDF association. |
+| No matching documents | Clear the filters in Documents. |
+| An add-on is absent | It must contain an indexed PDF inside its package folder. |
+| You added or moved a PDF | Run **Scan the library**. Imports are indexed automatically. |
+| A PDF will not open | Check that it still exists and opens from File Explorer. |
 
-Dispatch stores file references. A [catalog backup](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Settings-backups-and-troubleshooting) cannot recover a missing manual. Keep a copy of the original package.
+Documents stay in their package folders. Catalog backups contain references, not the PDF files.

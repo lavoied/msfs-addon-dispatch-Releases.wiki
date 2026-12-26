@@ -1,39 +1,35 @@
-# Settings, backups and restore
+# Settings and Backups
 
-Dispatch stores user data under `%LOCALAPPDATA%\MSFSAddonDispatch`. Paste that path into the File Explorer address bar. The portable executable can be replaced independently of this folder.
+Open **Settings** to change folders, language, appearance, categories, image search and update preferences. Data is stored under %LOCALAPPDATA%\MSFSAddonDispatch, independently of the portable executable.
 
-## What should I back up?
+## What a Backup Includes
 
-| What you want to protect | What to do |
+| What to protect | How |
 | --- | --- |
-| Catalog records, stored thumbnails, presets and pinned views | Create a **catalog backup** in Settings. |
-| Package files, package images and PDF manuals | Keep separate copies of the original library folders. |
-| Marketplace airport settings | Use **Tools → Marketplace → Backup Content.xml** before changes. |
-| Folder choices, interface preferences and custom settings | Record them separately. Catalog restore does not restore these preferences. |
+| Catalog records, stored thumbnails, presets and pinned views | Create a catalog backup. |
+| Add-on files, package images and PDF manuals | Keep separate copies of your library. |
+| Built-in airport settings | Back up Content.xml in Built-in Airport Manager. |
+| Folder choices and interface preferences | Record them separately; catalog restore does not restore them. |
 
-A catalog backup alone cannot rebuild a library after a drive failure. Keep a copy of important backups on another drive.
+## Create or Restore a Backup
 
-## Create a catalog backup
+1. Open **Settings → Backups**.
+2. Choose **Back up now**, then **Open folder** to find the backup.
+3. To restore, select **Restore…**, verify the backup and confirm.
+4. Close and reopen Dispatch to complete the restore.
 
-1. Open **Settings → Backups** in 0.9.9. In 0.9.8, look for **Catalog backups** in Settings.
-2. Choose **Back up now** and wait for confirmation.
-3. Choose **Open folder** to locate the saved `.dispatch.sqlite` file.
+Dispatch makes a safety copy before restoring. Review the library paths and **All active** afterward. Restoring presets does not apply them or change Community links.
 
-With **Automatic weekly backup** enabled, Dispatch keeps the four most recent automatic backups. Manual and safety copies are separate. Older catalog-only backups can remain on disk without appearing in the restore list.
+Weekly automatic backups keep the four most recent automatic copies. Keep important backups on another drive.
 
-## Restore a previous state
+## Change a Library Folder
 
-1. Check that the library drive is connected and that the configured folders are correct.
-2. Select **Restore…**. Check the date and type of the backup before confirming.
-3. Close and reopen Dispatch. At startup it saves a safety copy, then replaces the database, presets and pinned views with the selected backup.
-4. Review **All active**. Restoring a preset definition does not apply it or change Community links. If the library files have changed since the backup, verify the folder paths before scanning.
+Changing the selected folder does not move package files. If you moved the library in File Explorer, use **I moved my library** to match packages and repair verified Community links. Use **Use another library** to keep a different collection separate. Close MSFS and review the proposed changes before confirming.
 
-## Settings worth checking in 0.9.9
+## Updates
 
-- **Folders** · In 0.9.9, folder changes take effect immediately, even if you later choose **Cancel**. Changing the library location does not move your packages.
-- **Appearance** · Choose day or night mode and adjust cover size.
-- **Categories** · Add or rename subcategories. Removing one hides the filter and keeps the add-on records.
-- **Thumbnails** · [Configure optional image search](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Serper-setup).
-- **Updates** · A startup check can alert you to a new version. You decide when to install it.
+Enable startup checks to see when an update is available. Open **About** to install it or choose whether to include pre-release versions. Installation remains your choice.
 
-[Find logs and troubleshoot a problem](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Troubleshooting)
+**Upgrading from the earlier 1.0.0 preview?** Download beta.2 manually; that preview's updater cannot read beta version numbers.
+
+[Troubleshooting →](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Troubleshooting)

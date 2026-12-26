@@ -1,29 +1,39 @@
-# MSFS Addon Dispatch user guide
+# User Guide
 
-Use this Wiki for instructions, examples and troubleshooting. For short demonstrations, [watch the six video tutorials](https://lavoied.github.io/msfs-addon-dispatch-Releases/#videos).
+Short guides for **MSFS Addon Dispatch 1.0.0-beta.2**, using English button names. Older releases may differ.
 
-**Versions covered** · [0.9.8 stable](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.8) and [0.9.9 pre-release](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases/tag/v0.9.9) on Windows x64 with Microsoft Flight Simulator 2024. Steps use English button names. Features specific to 0.9.9 are marked.
+**[New here? Start with setup →](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Getting-started)**
 
-## Where are your add-ons now?
+## Main Features
 
-| Starting point | First step |
+| Feature | What you can do |
 | --- | --- |
-| I already have a library outside Community. | [Choose the folders and run your first scan](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Getting-started). |
-| I downloaded one or more archives. | [Import or update a package](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Import-and-update). |
-| I installed a package directly in Community. | [Identify the installation and decide whether to transfer it](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Add-on-transfer) in 0.9.9. |
-| I own a Marketplace airport and another version of the same airport. | [Compare versions and manage the Marketplace entry](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Diagnostics-and-Marketplace). |
+| [Library and filters](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Sidebar-guide) | Browse covers or lists and organize your collection. |
+| [Import and update](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Import-and-update) | Add ZIP, RAR and 7z packages or update existing ones. |
+| [Activation](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Activation) | Choose what loads in MSFS without moving library files. |
+| [Pinned views and presets](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Views-and-presets) | Save searches and flight setups. |
+| [Scenery map](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Scenery-map) | Explore airports offline and activate scenery by area. |
+| [Add-on details](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Details) | Edit catalog information, tags and notes. |
+| [Thumbnails](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Thumbnail-management) | Add images and choose a cover. |
+| [Documents](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Documents) | Find PDF manuals and checklists. |
+| [Dependencies and conflicts](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Dependencies-and-conflicts) | Manage required add-ons and incompatible alternatives. |
 
-## Work with your library
+## Tools at a Glance
 
-- [Library, filters and presets](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Sidebar-guide) · Classify add-ons, compare versions, pin searches and save a flight setup.
-- [Scenery map](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Scenery-map) · Zoom, filter by subcategory and activate an area.
-- [Airport locations](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Airport-locations-and-BGL-coordinates) · Understand BGL coordinates and investigate a missing airport.
-- [Details and thumbnails](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Thumbnail-management) · Edit a catalog entry, change its cover and understand what saves immediately.
-- [Optional Serper search](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Serper-setup) · Configure in-app image search or use the clipboard.
-- [PDF manuals](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Documents) · Find guides and resolve missing files.
+Open **Tools** in the sidebar.
 
-## Before changing your setup
+| Tool | When to use it |
+| --- | --- |
+| [Diagnostics](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Diagnostics-and-Marketplace) | Check duplicate airports, identical copies, incomplete scenery and blocked links. |
+| [Built-in Airports](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Built-in-airports) | Enable or disable supported installed airports for the next MSFS launch. |
+| [Disk Usage](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Disk-usage) | Find the packages taking up the most space. |
+| [Dependency Analyzer (Beta)](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Dependency-analyzer) | Review missing requirements, conflicts and invalid presets. |
+| [Library cleanup](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Library-cleanup) | Remove obsolete catalog records and unused images. |
+| [Add-on transfer](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Add-on-transfer) | Move packages between Community and your library. |
 
-[Check what a backup includes](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Settings-backups-and-troubleshooting) before moving files or restoring a catalog. If something looks wrong, start with [troubleshooting](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Troubleshooting).
+## Settings and Help
 
-[Download Dispatch](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases) · [Report an issue](https://github.com/lavoied/msfs-addon-dispatch-Releases/issues)
+- [Settings and backups](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Settings-backups-and-troubleshooting)
+- [Troubleshooting](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Troubleshooting)
+- [Video tutorials](https://lavoied.github.io/msfs-addon-dispatch-Releases/#videos) — recorded in 0.9.9; some controls have changed.
+- [Downloads and release notes](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases)

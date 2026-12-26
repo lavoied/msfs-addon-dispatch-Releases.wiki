@@ -1,26 +1,33 @@
-**[User guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Home)** · [Videos](https://lavoied.github.io/msfs-addon-dispatch-Releases/#videos)
+**[User Guide](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Home)**
 
-**Set up**
+**Start Here**
 
-- [First scan](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Getting-started)
+- [Getting Started](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Getting-started)
+
+**Main Features**
+
+- [Library and filters](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Sidebar-guide)
 - [Import and update](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Import-and-update)
+- [Activation](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Activation)
+- [Pinned views and presets](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Views-and-presets)
+- [Scenery map](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Scenery-map)
+- [Add-on details](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Details)
+- [Thumbnails](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Thumbnail-management)
+- [Documents](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Documents)
+- [Dependencies and conflicts](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Dependencies-and-conflicts)
+
+**Tools**
+
+- [Diagnostics](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Diagnostics-and-Marketplace)
+- [Built-in Airports](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Built-in-airports)
+- [Disk Usage](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Disk-usage)
+- [Dependency Analyzer (Beta)](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Dependency-analyzer)
+- [Library cleanup](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Library-cleanup)
 - [Add-on transfer](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Add-on-transfer)
 
-**Organize**
-
-- [Filters and presets](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Sidebar-guide)
-- [Details and thumbnails](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Thumbnail-management)
-- [Serper search](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Serper-setup)
-- [PDF manuals](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Documents)
-
-**Prepare a flight**
-
-- [Scenery map](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Scenery-map)
-- [Airport locations](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Airport-locations-and-BGL-coordinates)
-- [Diagnostics and Marketplace](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Diagnostics-and-Marketplace)
-
-**Maintain**
+**Help**
 
 - [Settings and backups](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Settings-backups-and-troubleshooting)
 - [Troubleshooting](https://github.com/lavoied/msfs-addon-dispatch-Releases/wiki/Troubleshooting)
+- [Videos](https://lavoied.github.io/msfs-addon-dispatch-Releases/#videos)
 - [Downloads](https://github.com/lavoied/msfs-addon-dispatch-Releases/releases)
